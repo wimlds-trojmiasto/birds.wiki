@@ -67,3 +67,10 @@ Github Kanban boards + issues
 
 ## Domain knowledge
 Spośród różnego rodzaju głosów ptaków pobieramy ŚPIEW ("SONG" na xeno-canto)
+
+## Data sources
+
+Data must be tagged birds **songs**.
+
+ - https://www.xeno-canto.org/
+ - https://freesound.org/
