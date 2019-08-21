@@ -64,3 +64,6 @@ Github Kanban boards + issues
 33. Zięba	Fringilla coelebs
 
 ## Responsibility graph
+
+## Domain knowledge
+Spośród różnego rodzaju głosów ptaków pobieramy ŚPIEW ("SONG" na xeno-canto)
